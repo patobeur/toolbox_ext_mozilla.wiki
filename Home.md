@@ -1,6 +1,17 @@
+
 # Welcome to the toolbox_ext_mozilla wiki!
 
-## Toolbar icon 
+## Toolbar extension
+This is one more extension creation exercise for Mozilla Firefox ! 
+This may be used as template !
+
+## Objectives/Purposes
+Educational et utilities
+
+## Tools/Outils
+From scratch Mind and mozilla hacks docs
+Visual Studio Code 1.52.1
+Firefox Browser tools Mozilla 84.0.1 (64 bits)
 
 ### Arbo
 * html front (1 nav + 3 blocs)
@@ -21,13 +32,16 @@
 * manifest.json (as usual)
 
 
-front
-* need an bookmarks list stored in toobox.js 
+### front todo
+* need an bookmarks list stored in toobox.js for index front page
+  - [1] apparently ok
+  * todo next : store this in browser.storage.sync to add bookmarks editable (or not) easyle with firefox setting page
+  - [ ] apparently ok
 * need an info page for information daily updates ?
 * need an option page for profile settings
 * need an option page for extensions accessible settings
 
-back
+### back  todo
 * need storage app
 * need more practice
 * more documentation
