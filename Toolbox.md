@@ -1,4 +1,3 @@
-
 # Welcome to the toolbox_ext_mozilla wiki!
 
 ## Toolbar extension
