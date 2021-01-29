@@ -15,3 +15,5 @@
   * options.js (js controller staring data)
 * make_clean_one.bat (make clean extension folder of the git repository)
 * manifest.json (as usual)
+
+this clearly need to be restored
