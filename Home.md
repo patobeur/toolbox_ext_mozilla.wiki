@@ -13,7 +13,8 @@ From scratch Mind and mozilla hacks docs
 Visual Studio Code 1.52.1
 Firefox Browser tools Mozilla 84.0.1 (64 bits)
 
-### [Structure/Arborescence](https://github.com/patobeur/toolbox_ext_mozilla/wiki/Structure)
+### Structure/Arborescence
+Page->[link](https://github.com/patobeur/toolbox_ext_mozilla/wiki/Structure)
 
 ### front todo
 * need an bookmarks list stored in toobox.js for index front page
